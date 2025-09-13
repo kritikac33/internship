@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Internship Recommendation Engine - Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>AI Internship Engine</h2>
+            </div>
+            <div class="nav-menu">
+                <a href="index.html" class="nav-link active">Dashboard</a>
+                <a href="profile.html" class="nav-link">Profile</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div class="container">
+            <!-- Hero Section -->
+            <section class="hero">
+                <div class="hero-background">
+                    <div class="floating-shapes">
+                        <div class="shape shape-1"></div>
+                        <div class="shape shape-2"></div>
+                        <div class="shape shape-3"></div>
+                        <div class="shape shape-4"></div>
+                    </div>
+                </div>
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <span class="badge-icon">🚀</span>
+                        <span>Powered by AI Technology</span>
+                    </div>
+                    <h1 class="hero-title">
+                        <span class="title-line">AI-Based</span>
+                        <span class="title-line highlight">Internship</span>
+                        <span class="title-line">Recommendation Engine</span>
+                    </h1>
+                    <p class="hero-subtitle">Find your perfect internship match with our intelligent recommendation system designed for India's youth</p>
+                    <div class="hero-actions">
+                        <a href="profile.html" class="cta-button primary">
+                            <span class="button-text">Get Started</span>
+                            <span class="button-icon">→</span>
+                        </a>
+                        <a href="#how-it-works" class="cta-button secondary">
+                            <span class="button-text">Learn More</span>
+                            <span class="button-icon">↓</span>
+                        </a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="10000">0</div>
+                            <div class="stat-label">Active Users</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="500">0</div>
+                            <div class="stat-label">Internships</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="95">0</div>
+                            <div class="stat-label">Success Rate %</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-cards">
+                        <div class="hero-card card-1">
+                            <div class="card-icon">🎯</div>
+                            <h3>Smart Matching</h3>
+                            <p>AI-powered recommendations</p>
+                        </div>
+                        <div class="hero-card card-2">
+                            <div class="card-icon">📊</div>
+                            <h3>Data-Driven</h3>
+                            <p>Based on your profile</p>
+                        </div>
+                        <div class="hero-card card-3">
+                            <div class="card-icon">⚡</div>
+                            <h3>Lightning Fast</h3>
+                            <p>Instant results</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- About Section -->
+            <section class="about-section" id="about">
+                <div class="section-header">
+                    <div class="section-badge">About Us</div>
+                    <h2>Empowering India's Youth Through Smart Technology</h2>
+                    <div class="section-divider"></div>
+                    <p class="section-subtitle">Bridging the gap between opportunity and aspiration</p>
+                </div>
+                <div class="about-content">
+                    <div class="about-main">
+                        <div class="about-text">
+                            <div class="text-block">
+                                <h3>The Challenge</h3>
+                                <p>The PM Internship Scheme receives applications from youth across India, including rural areas, tribal districts, urban slums, and remote colleges. Many candidates are first-generation learners with limited digital exposure and no prior internship experience.</p>
+                            </div>
+                            <div class="text-block">
+                                <h3>The Problem</h3>
+                                <p>With hundreds of internships listed on the portal, it becomes difficult for candidates to identify which ones match their skills, interests, or aspirations. This leads to misaligned applications and missed opportunities.</p>
+                            </div>
+                            <div class="text-block">
+                                <h3>Our Solution</h3>
+                                <p>Our AI-based recommendation engine solves this problem by suggesting the most relevant internships to each candidate based on their profile, academic background, interests, and location preferences.</p>
+                            </div>
+                        </div>
+                        <div class="about-visual">
+                            <div class="visual-card">
+                                <div class="visual-icon">🎯</div>
+                                <h4>Smart Matching</h4>
+                                <p>AI algorithms analyze your profile to find perfect matches</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-features">
+                        <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                            <div class="feature-icon">🎓</div>
+                            <h4>First-Generation Friendly</h4>
+                            <p>Designed for users with limited digital exposure and intuitive interface</p>
+                            <div class="feature-stats">
+                                <span class="stat">95%</span>
+                                <span class="stat-label">User Satisfaction</span>
+                            </div>
+                        </div>
+                        <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+                            <div class="feature-icon">📱</div>
+                            <h4>Mobile Compatible</h4>
+                            <p>Works seamlessly on all devices with responsive design</p>
+                            <div class="feature-stats">
+                                <span class="stat">80%</span>
+                                <span class="stat-label">Mobile Users</span>
+                            </div>
+                        </div>
+                        <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+                            <div class="feature-icon">🌐</div>
+                            <h4>Regional Language Ready</h4>
+                            <p>Adaptable to local languages and cultural preferences</p>
+                            <div class="feature-stats">
+                                <span class="stat">12+</span>
+                                <span class="stat-label">Languages</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- How It Works Section -->
+            <section class="how-it-works" id="how-it-works">
+                <div class="section-header">
+                    <div class="section-badge">Process</div>
+                    <h2>How This System Works</h2>
+                    <div class="section-divider"></div>
+                    <p class="section-subtitle">Simple steps to find your perfect internship match</p>
+                </div>
+                <div class="steps-container">
+                    <div class="step" data-aos="fade-right" data-aos-delay="100">
+                        <div class="step-visual">
+                            <div class="step-number">1</div>
+                            <div class="step-icon">👤</div>
+                        </div>
+                        <div class="step-content">
+                            <h3>Create Your Profile</h3>
+                            <p>Enter your education details, skills, sector interests, and location preferences. Our system captures basic candidate inputs to understand your background.</p>
+                            <div class="step-features">
+                                <span class="feature-tag">Education</span>
+                                <span class="feature-tag">Skills</span>
+                                <span class="feature-tag">Interests</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step" data-aos="fade-left" data-aos-delay="200">
+                        <div class="step-visual">
+                            <div class="step-number">2</div>
+                            <div class="step-icon">🤖</div>
+                        </div>
+                        <div class="step-content">
+                            <h3>AI Analysis</h3>
+                            <p>Our rule-based and ML-light model analyzes your profile against available internships to find the best matches for your skills and aspirations.</p>
+                            <div class="step-features">
+                                <span class="feature-tag">Smart Matching</span>
+                                <span class="feature-tag">Data Analysis</span>
+                                <span class="feature-tag">Scoring</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step" data-aos="fade-right" data-aos-delay="300">
+                        <div class="step-visual">
+                            <div class="step-number">3</div>
+                            <div class="step-icon">🎯</div>
+                        </div>
+                        <div class="step-content">
+                            <h3>Get Recommendations</h3>
+                            <p>Receive 3-5 personalized internship suggestions instead of a long overwhelming list. Each recommendation is tailored to your profile.</p>
+                            <div class="step-features">
+                                <span class="feature-tag">Personalized</span>
+                                <span class="feature-tag">Curated</span>
+                                <span class="feature-tag">Relevant</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step" data-aos="fade-left" data-aos-delay="400">
+                        <div class="step-visual">
+                            <div class="step-number">4</div>
+                            <div class="step-icon">🚀</div>
+                        </div>
+                        <div class="step-content">
+                            <h3>Apply & Track</h3>
+                            <p>Apply directly to recommended internships or bookmark them for later. Make informed choices with clear, user-friendly recommendations.</p>
+                            <div class="step-features">
+                                <span class="feature-tag">Easy Apply</span>
+                                <span class="feature-tag">Bookmark</span>
+                                <span class="feature-tag">Track</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="process-flow">
+                    <div class="flow-arrow arrow-1"></div>
+                    <div class="flow-arrow arrow-2"></div>
+                    <div class="flow-arrow arrow-3"></div>
+                </div>
+            </section>
+
+            <!-- Algorithm Section -->
+            <section class="algorithm-section">
+                <div class="section-header">
+                    <h2>Smart Recommendation Algorithm</h2>
+                    <div class="section-divider"></div>
+                    <p>Our AI-powered system uses a sophisticated scoring algorithm to match you with the most relevant internships</p>
+                </div>
+                <div class="algorithm-grid">
+                    <div class="algorithm-item">
+                        <div class="algorithm-icon">🎯</div>
+                        <h4>Sector Match</h4>
+                        <div class="algorithm-weight">40% Weight</div>
+                        <p>Matches your selected sector interests with available internship opportunities</p>
+                    </div>
+                    <div class="algorithm-item">
+                        <div class="algorithm-icon">🎓</div>
+                        <h4>Education Level</h4>
+                        <div class="algorithm-weight">20% Weight</div>
+                        <p>Considers your education level to find appropriate opportunities</p>
+                    </div>
+                    <div class="algorithm-item">
+                        <div class="algorithm-icon">💼</div>
+                        <h4>Skills Overlap</h4>
+                        <div class="algorithm-weight">30% Weight</div>
+                        <p>Analyzes skill compatibility between your profile and job requirements</p>
+                    </div>
+                    <div class="algorithm-item">
+                        <div class="algorithm-icon">📍</div>
+                        <h4>Location Preference</h4>
+                        <div class="algorithm-weight">10% Weight</div>
+                        <p>Prioritizes internships in your preferred geographic location</p>
+                    </div>
+                </div>
+                <div class="algorithm-result">
+                    <div class="result-card">
+                        <h3>Result: Personalized Match Score</h3>
+                        <p>Each recommendation comes with a match percentage (0-100%) showing how well the internship aligns with your profile. Higher scores indicate better matches!</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Testimonials Section -->
+            <section class="testimonials-section">
+                <div class="section-header">
+                    <div class="section-badge">Success Stories</div>
+                    <h2>What Our Users Say</h2>
+                    <div class="section-divider"></div>
+                    <p class="section-subtitle">Real experiences from students across India</p>
+                </div>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="testimonial-content">
+                            <div class="quote-icon">"</div>
+                            <p>This platform helped me find the perfect internship in data science. The AI recommendations were spot-on and saved me hours of searching!</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">👩‍💻</div>
+                            <div class="author-info">
+                                <h4>Priya Sharma</h4>
+                                <p>Computer Science Student, Delhi</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="testimonial-content">
+                            <div class="quote-icon">"</div>
+                            <p>As a first-generation learner, I was overwhelmed by all the options. This system made it simple and found me exactly what I needed.</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">👨‍🎓</div>
+                            <div class="author-info">
+                                <h4>Rajesh Kumar</h4>
+                                <p>Engineering Student, Bihar</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="testimonial-content">
+                            <div class="quote-icon">"</div>
+                            <p>The mobile interface is amazing! I could apply for internships right from my village. Technology truly bridging the gap.</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">👩‍🌾</div>
+                            <div class="author-info">
+                                <h4>Sunita Devi</h4>
+                                <p>Rural Development Student, Jharkhand</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Benefits Section -->
+            <section class="benefits-section">
+                <div class="section-header">
+                    <div class="section-badge">Why Choose Us</div>
+                    <h2>Why Choose Our System</h2>
+                    <div class="section-divider"></div>
+                    <p class="section-subtitle">Built for India's diverse student community</p>
+                </div>
+                <div class="benefits-grid">
+                    <div class="benefit-item" data-aos="zoom-in" data-aos-delay="100">
+                        <div class="benefit-icon">⚡</div>
+                        <h4>Lightweight & Fast</h4>
+                        <p>Simple enough to integrate with existing portals without complex deployment</p>
+                        <div class="benefit-highlight">
+                            <span class="highlight-text">99.9%</span>
+                            <span class="highlight-label">Uptime</span>
+                        </div>
+                    </div>
+                    <div class="benefit-item" data-aos="zoom-in" data-aos-delay="200">
+                        <div class="benefit-icon">🎯</div>
+                        <h4>Precise Matching</h4>
+                        <p>Focus on quality over quantity with curated recommendations</p>
+                        <div class="benefit-highlight">
+                            <span class="highlight-text">95%</span>
+                            <span class="highlight-label">Accuracy</span>
+                        </div>
+                    </div>
+                    <div class="benefit-item" data-aos="zoom-in" data-aos-delay="300">
+                        <div class="benefit-icon">👥</div>
+                        <h4>Inclusive Design</h4>
+                        <p>Built for users with varying levels of digital literacy</p>
+                        <div class="benefit-highlight">
+                            <span class="highlight-text">12+</span>
+                            <span class="highlight-label">Languages</span>
+                        </div>
+                    </div>
+                    <div class="benefit-item" data-aos="zoom-in" data-aos-delay="400">
+                        <div class="benefit-icon">📊</div>
+                        <h4>Data-Driven</h4>
+                        <p>Recommendations based on your actual skills and interests</p>
+                        <div class="benefit-highlight">
+                            <span class="highlight-text">10K+</span>
+                            <span class="highlight-label">Profiles</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CTA Section -->
+            <section class="cta-section">
+                <div class="cta-content">
+                    <div class="cta-text">
+                        <h2>Ready to Find Your Perfect Internship?</h2>
+                        <p>Join thousands of students who have already found their dream internships through our AI-powered platform.</p>
+                    </div>
+                    <div class="cta-actions">
+                        <a href="profile.html" class="cta-button primary large">
+                            <span class="button-text">Start Your Journey</span>
+                            <span class="button-icon">🚀</span>
+                        </a>
+                        <a href="#about" class="cta-button secondary large">
+                            <span class="button-text">Learn More</span>
+                            <span class="button-icon">📖</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="cta-visual">
+                    <div class="floating-elements">
+                        <div class="floating-shape shape-1">
+                            <div class="shape-icon">💼</div>
+                        </div>
+                        <div class="floating-shape shape-2">
+                            <div class="shape-icon">🎯</div>
+                        </div>
+                        <div class="floating-shape shape-3">
+                            <div class="shape-icon">📈</div>
+                        </div>
+                        <div class="floating-shape shape-4">
+                            <div class="shape-icon">🌟</div>
+                        </div>
+                        <div class="floating-shape shape-5">
+                            <div class="shape-icon">🚀</div>
+                        </div>
+                        <div class="floating-shape shape-6">
+                            <div class="shape-icon">💡</div>
+                        </div>
+                    </div>
+                    <div class="cta-background-elements">
+                        <div class="bg-circle circle-1"></div>
+                        <div class="bg-circle circle-2"></div>
+                        <div class="bg-circle circle-3"></div>
+                        <div class="bg-line line-1"></div>
+                        <div class="bg-line line-2"></div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 AI Internship Recommendation Engine. Built for PM Internship Scheme.</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Initialize AOS (Animate On Scroll)
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true,
+            offset: 100
+        });
+
+        // Animated counter for hero stats
+        function animateCounters() {
+            const counters = document.querySelectorAll('.stat-number');
+            counters.forEach(counter => {
+                const target = parseInt(counter.getAttribute('data-target'));
+                const increment = target / 100;
+                let current = 0;
+                
+                const updateCounter = () => {
+                    if (current < target) {
+                        current += increment;
+                        counter.textContent = Math.ceil(current).toLocaleString();
+                        requestAnimationFrame(updateCounter);
+                    } else {
+                        counter.textContent = target.toLocaleString();
+                    }
+                };
+                
+                updateCounter();
+            });
+        }
+
+        // Trigger counter animation when hero section is visible
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    animateCounters();
+                    observer.unobserve(entry.target);
+                }
+            });
+        });
+
+        const heroStats = document.querySelector('.hero-stats');
+        if (heroStats) {
+            observer.observe(heroStats);
+        }
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>

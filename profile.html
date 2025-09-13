@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Internship Recommendation Engine - Profile</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>AI Internship Engine</h2>
+            </div>
+            <div class="nav-menu">
+                <a href="index.html" class="nav-link">Dashboard</a>
+                <a href="profile.html" class="nav-link active">Profile</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div class="container">
+            <div class="profile-layout">
+                <!-- Profile Form Section -->
+                <section class="profile-form-section">
+                    <div class="form-header">
+                        <h1>Create Your Profile</h1>
+                        <p>Fill in your details to get personalized internship recommendations</p>
+                    </div>
+                    
+                    <form class="profile-form" id="profileForm">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required placeholder="Enter your full name">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="education">Education *</label>
+                            <select id="education" name="education" required>
+                                <option value="">Select your education level</option>
+                                <option value="high-school">High School (10th)</option>
+                                <option value="intermediate">Intermediate (12th)</option>
+                                <option value="diploma">Diploma</option>
+                                <option value="bachelor">Bachelor's Degree</option>
+                                <option value="master">Master's Degree</option>
+                                <option value="phd">PhD</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="skills">Skills *</label>
+                            <textarea id="skills" name="skills" required placeholder="Enter your skills (e.g., Python, JavaScript, Data Analysis, Communication)"></textarea>
+                            <small>Separate multiple skills with commas</small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="sector">Sector Interests *</label>
+                            <div class="checkbox-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="sector" value="technology">
+                                    <span class="checkmark"></span>
+                                    Technology
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="sector" value="finance">
+                                    <span class="checkmark"></span>
+                                    Finance
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="sector" value="healthcare">
+                                    <span class="checkmark"></span>
+                                    Healthcare
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="sector" value="education">
+                                    <span class="checkmark"></span>
+                                    Education
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="sector" value="government">
+                                    <span class="checkmark"></span>
+                                    Government
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="sector" value="nonprofit">
+                                    <span class="checkmark"></span>
+                                    Non-profit
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="state">State *</label>
+                                <select id="state" name="state" required>
+                                    <option value="">Select State</option>
+                                    <option value="andhra-pradesh">Andhra Pradesh</option>
+                                    <option value="arunachal-pradesh">Arunachal Pradesh</option>
+                                    <option value="assam">Assam</option>
+                                    <option value="bihar">Bihar</option>
+                                    <option value="chhattisgarh">Chhattisgarh</option>
+                                    <option value="delhi">Delhi</option>
+                                    <option value="gujarat">Gujarat</option>
+                                    <option value="haryana">Haryana</option>
+                                    <option value="himachal-pradesh">Himachal Pradesh</option>
+                                    <option value="jammu-kashmir">Jammu & Kashmir</option>
+                                    <option value="jharkhand">Jharkhand</option>
+                                    <option value="karnataka">Karnataka</option>
+                                    <option value="kerala">Kerala</option>
+                                    <option value="madhya-pradesh">Madhya Pradesh</option>
+                                    <option value="maharashtra">Maharashtra</option>
+                                    <option value="manipur">Manipur</option>
+                                    <option value="meghalaya">Meghalaya</option>
+                                    <option value="mizoram">Mizoram</option>
+                                    <option value="nagaland">Nagaland</option>
+                                    <option value="odisha">Odisha</option>
+                                    <option value="punjab">Punjab</option>
+                                    <option value="rajasthan">Rajasthan</option>
+                                    <option value="sikkim">Sikkim</option>
+                                    <option value="tamil-nadu">Tamil Nadu</option>
+                                    <option value="telangana">Telangana</option>
+                                    <option value="tripura">Tripura</option>
+                                    <option value="uttar-pradesh">Uttar Pradesh</option>
+                                    <option value="uttarakhand">Uttarakhand</option>
+                                    <option value="west-bengal">West Bengal</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="city">City *</label>
+                                <input type="text" id="city" name="city" required placeholder="Enter your city">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="github">GitHub Account Link</label>
+                            <input type="url" id="github" name="github" placeholder="https://github.com/yourusername">
+                            <small>Optional: Link to verify your work and projects</small>
+                        </div>
+                    </form>
+                </section>
+
+                <!-- Resume Preview Section -->
+                <section class="resume-preview-section">
+                    <div class="preview-header">
+                        <h2>Live Resume Preview</h2>
+                        <p>Your professional resume updates as you type</p>
+                    </div>
+                    
+                    <div class="resume-preview" id="resumePreview">
+                        <div class="resume-header">
+                            <h1 class="resume-name" id="resumeName">Your Name</h1>
+                            <div class="resume-contact">
+                                <p id="resumeLocation">City, State</p>
+                                <p id="resumeGithub" class="github-link" style="display: none;">GitHub Profile</p>
+                            </div>
+                        </div>
+                        
+                        <div class="resume-section">
+                            <h3>Education</h3>
+                            <p id="resumeEducation">Education Level</p>
+                        </div>
+                        
+                        <div class="resume-section">
+                            <h3>Skills</h3>
+                            <p id="resumeSkills">Your skills will appear here</p>
+                        </div>
+                        
+                        <div class="resume-section">
+                            <h3>Interests</h3>
+                            <p id="resumeInterests">Your sector interests will appear here</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Recommendations Section -->
+            <section class="recommendations-section" id="recommendationsSection" style="display: none;">
+                <div class="section-header">
+                    <h2>Recommended Internships</h2>
+                    <div class="section-divider"></div>
+                    <p>Based on your profile, here are the best matches for you:</p>
+                </div>
+                
+                <div class="recommendations-tabs">
+                    <button class="tab-button active" onclick="showTab('recommendations')">
+                        <span class="tab-icon">🎯</span>
+                        Recommendations
+                    </button>
+                    <button class="tab-button" onclick="showTab('bookmarks')">
+                        <span class="tab-icon">🔖</span>
+                        Bookmarked (<span id="bookmarkCount">0</span>)
+                    </button>
+                </div>
+                
+                <!-- Filter Section -->
+                <div class="filter-section" id="filterSection">
+                    <div class="filter-container">
+                        <div class="filter-group">
+                            <label for="sectorFilter">Filter by Sector:</label>
+                            <select id="sectorFilter" class="filter-select">
+                                <option value="">All Sectors</option>
+                                <option value="technology">Technology</option>
+                                <option value="finance">Finance</option>
+                                <option value="healthcare">Healthcare</option>
+                                <option value="education">Education</option>
+                                <option value="government">Government</option>
+                                <option value="nonprofit">Non-profit</option>
+                            </select>
+                        </div>
+                        <div class="filter-group">
+                            <label for="locationFilter">Filter by Location:</label>
+                            <input type="text" id="locationFilter" class="filter-input" placeholder="Search by city or state...">
+                        </div>
+                        <div class="filter-group">
+                            <button class="clear-filters-btn" onclick="clearFilters()">
+                                <span class="filter-icon">🗑️</span>
+                                Clear Filters
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="recommendations-grid" id="recommendationsGrid">
+                    <!-- Recommendations will be populated by JavaScript -->
+                </div>
+                
+                <div class="bookmarks-grid" id="bookmarksGrid" style="display: none;">
+                    <!-- Bookmarked internships will be populated by JavaScript -->
+                </div>
+                
+                <!-- Toast Notification Container -->
+                <div class="toast-container" id="toastContainer"></div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 AI Internship Recommendation Engine. Built for PM Internship Scheme.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
